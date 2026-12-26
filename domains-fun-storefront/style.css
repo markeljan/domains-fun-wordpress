@@ -1,0 +1,98 @@
+/* All styles stay within the listing. Font choices come from the active theme. */
+ul.dfun-list,
+.entry-content ul.dfun-list {
+	display: grid;
+	gap: 1.1rem;
+	grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr));
+	list-style: none;
+	padding: 0;
+	text-align: left;
+}
+.dfun-list > li.dfun-card {
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	gap: .85rem;
+	min-width: 0;
+	margin: 0;
+	padding: clamp(1rem,3vw,1.6rem);
+	color: #191913;
+	background: #fffdf6;
+	border: 1.5px solid #191913;
+	border-radius: 1.2rem;
+	box-shadow: 3px 4px 0 #191913;
+	overflow-wrap: anywhere;
+	line-height: 1.4;
+}
+.dfun-card .dfun-name {
+	display: block;
+	letter-spacing: -.035em;
+	font-size: clamp(1.25rem,3vw,1.7rem);
+	font-weight: 730;
+	line-height: 1.12;
+}
+.dfun-card .dfun-copy {
+	color: #47473e;
+	font-size: 1rem;
+	margin: 0;
+	line-height: 1.5;
+}
+.dfun-card .dfun-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: .85rem;
+	margin-top: auto;
+	padding-top: 1.05rem;
+	border-top: 1px solid #dedcd1;
+}
+.dfun-card .dfun-amount {
+	font-size: .95rem;
+	font-weight: 600;
+}
+.dfun-card .dfun-open,
+.dfun-card .dfun-open:visited {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .5rem;
+	max-width: 100%;
+	box-sizing: border-box;
+	min-height: 44px;
+	padding: .65rem 1.05rem;
+	font-size: .95rem;
+	font-weight: 650;
+	line-height: 1.25;
+	color: #191913;
+	background: #ffda31;
+	border: 1.5px solid #191913;
+	border-radius: 99px;
+	text-align: center;
+	text-decoration: none;
+}
+.dfun-card .dfun-open:hover,
+.dfun-card .dfun-open:focus {
+	background: #aff0cd;
+	text-decoration: underline;
+	text-underline-offset: .18em;
+}
+.dfun-card .dfun-open:focus-visible {
+	outline: 3px solid #6041ab;
+	outline-offset: 4px;
+}
+
+@supports (container-type: inline-size) {
+	.dfun-list > li.dfun-card {
+		container: dfun / inline-size;
+	}
+	.dfun-card .dfun-name {
+		font-size: clamp(1.2rem,8.4cqi,1.7rem);
+	}
+	@container dfun (max-width: 21rem) {
+		.dfun-card .dfun-actions {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+	}
+}

@@ -1,0 +1,14 @@
+{
+  "apiVersion": 3,
+  "name": "domains-fun/storefront",
+  "version": "1.0.0",
+  "title": "Domain storefront",
+  "description": "Show the public domain names selected by the site administrator with prices and links for inquiries.",
+  "category": "widgets",
+  "icon": "store",
+  "keywords": ["portfolio", "offer", "domains.fun"],
+  "textdomain": "domains-fun-storefront",
+  "supports": { "html": false, "multiple": false, "customClassName": false, "className": false },
+  "editorScript": "domains-fun-storefront",
+  "style": "domains-fun-storefront"
+}
